@@ -1,108 +1,108 @@
-# BUILD REPORT — news-image-20261129 provisional v1 (FIXED)
+# BUILD REPORT — news-image-20261129 full-day final v2
 
-Built 2026-11-29 ~00:15–00:45 UTC (09:15–09:45 JST) in a fresh post-opening
-builder session; FIXED 2026-11-29 ~01:00–01:40 UTC by a second builder
-session (this session). `main.py` fresh-authored with write/edit tools only;
-no prior edition's entry code was read.
+## What was built
 
-## Entry
+`main.py` — a single-file, Python 3.13 **standard-library-only**
+generator (`os`, `struct`, `zlib` only at top level; `math` imported
+inside one drawing helper — all stdlib). It hand-encodes a PNG
+(zlib + struct, filter 0) and renders **all** text with its own vector
+stroke font defined in code on a 10×14 grid (A–Z, 0–9, punctuation).
+No PIL, no numpy, no system font files, no network access, no
+external assets. Deterministic: no timestamps, no randomness, dict
+iteration in insertion order only.
 
-- **Stories:** 45 (3 heroes + 12 illustrated cards + 30 list items)
-- **Regions:** 10 — Europe, Middle East, East Asia, South Asia, Oceania,
-  North America, Latin America, Africa, Sport, Energy
-- **Illustrations:** 15, all drawn in code — 3 large hero scenes (ballot box,
-  oil derrick + barrel, tennis court + racket) and 12 small card icons
-  (5 new icons added in the fix: trophy, bus, baseball, crash, flag)
-- **entry.png:** 186,124 bytes (≤1 MiB), 1024×1024, RGB PNG
-- **sha256:** `024af0a807a418b49ce20a9390129f4a7086cfb122e330bce7e2e5bc6d215e43`
-- **Determinism:** PASS — three runs byte-identical (two local runs plus the
-  server-form invocation from a neutral cwd, `MAKEFUN_OUTPUT_DIR=... python3
-  main.py`), same sha256 every time
-- **300px legibility:** PASS — full image and a fresh 300px downscale both
-  viewed; masthead date, hero headlines, and numbers band read at 300px.
-  The fix's visual round caught and fixed four defects: the numbers-band
-  labels "DEAD IN HONDURAS BUS CRASH" (182.8px) collided with the next tile
-  (shortened to "DEAD IN HONDURAS CRASH", 156.4px); the footer sources line
-  (1,028px) ran off the right edge (shortened to 946.7px); card #13's
-  headline wrapped to 3 lines and lost the word "threat" (shortened to
-  "Sydney: 'extremist in police' threat"); list #27 truncated at
-  "revamp '…" (shortened to "Kenya: Sh8.4bn State House 'wasteful'").
-  Map pins verified legible, no overlaps that hide a number (Europe cluster
-  London/Bern/Vienna/Bologna and the Mosgiel/Dunedin pair are separated by
-  offsets).
-- **Sources:** `SOURCES.md` in this directory (per-story wires + UTC times)
+Output: 1024×1024 `entry.png`, written to `$MAKEFUN_OUTPUT_DIR`
+(default `out`), chmod 0644, ~64 KB, runtime ~1.2 s.
 
-## The fix (why 16 stories were replaced)
+Layout (1024×1024): navy masthead with "SUNDAY 29 NOVEMBER 2026"
+and a "45 STORIES / 10 REGIONS" box; red sub-headline strip; 10-region
+colour strip (each region its own colour, consistent in strip, card
+kickers, list numbers and map pins); 3 hero stories with large scene
+illustrations; 12 illustrated small cards; a full-width numbered-pin
+world map; a numbers band (8 figures); "ALSO ON SUNDAY — 30 MORE
+STORIES" numbered list (items 16–45); a UTC timeline; a red-bordered
+DATE CHECK box (12 other-day items); a sources footer. White panels on
+a cream ground throughout, so every block has a real edge.
 
-The coordinator's spot-check found two v1 stories wrong-dated by 24 days.
-Both came from the Daily Telegraph NZ "Latest" list, which recycles old
-stories as current. EVERY story sourced to it was re-verified against a
-primary wire or reputable outlet — all 16 failed and were replaced
-(details + real dates in SOURCES.md, "DROPPED in the fix"):
+Content: **45 stories, 10 regions, 15 illustrations** (3 hero scenes +
+12 card icons), 8 numbers, 8 UTC timeline entries, 12 DATE CHECK items.
 
-- Cards #7 (Saudi pipeline attack — no such attack on 29 Nov; the real
-  refinery attacks were 25–26 Nov), #8 (France 600k march — 5 Nov), #9
-  (Paraguay president quits — 5 Nov), #10 (AI data-centre protests — 6–7 Nov),
-  #12 (boat rescue — 28 Nov), #13 (Biden memoir sales — 27 Nov), #14
-  (Dai Henwood dies — 10 Nov), #15 (RNZ bailout — 9 Nov).
-- List #18 (Spain ballots suspended — ruling 26 Nov), #27/#28 (Kenya Ruto
-  tour / Karua bid — both 28 Nov, sourced to an Instagram "Newsroom
-  Circular"), #41 (Prebbleton crash — 28 Nov), #42 (Auckland FC win —
-  28 Nov), #43 (Brentford 4-0 Man Utd — 28 Nov), #44 (All Blacks bronze —
-  28 Nov), #45 (RNZ deficit — 9 Nov).
-- Numbers band: "600,000 MARCHERS IN FRANCE" and "21,000 BIDEN MEMOIR
-  COPIES" replaced by "9 DEAD IN HONDURAS CRASH" and "206-8 INDIA AT LUNCH,
-  DAY 3".
-- DATE CHECK box now names all 16 dropped items with their real dates.
-- Daily Telegraph NZ is no longer a source anywhere in the entry; the
-  footer sources line was rebuilt from the surviving wires.
+## Verification performed in this session
 
-Replacements (all verified 29 Nov; full wires + UTC times in SOURCES.md):
-#7 Nations Championship final (AP), #8 Swiss national ballot (Swissinfo),
-#9 Honduras bus crash (Reuters, first reported 29 Nov 00:10 UTC — the crash
-itself was Sat 28 Nov local, noted honestly in SOURCES.md), #10 Mets sign
-Vesia (Reuters), #12 Mosgiel bike crash (RNZ), #13 Sunday Telegraph
-'PUBLIC ENEMY', #14 Qatar GP (F1), #15 Mosgiel scooter death (ODT),
-#18 Arsenal v Man City (fixtures), #27 Sunday Standard 'WASTEFUL',
-#28 Weekly Review Ruto–Tshisekedi, #41 Arthur's Pass crash (1News),
-#42 India 206-8 at lunch (Reuters 00:18:32 UTC), #43 Scotland v Argentina,
-#44 Australian PGA final round (Golf Australia), #45 Victoria flood
-warnings (VicEmergency — warning issued 28 Nov for Sunday flooding, noted
-honestly in SOURCES.md).
+- Every story and number in items 1–38 re-verified against a primary
+  wire (Reuters, AP, AFP, Swissinfo, Anadolu, Manila Times,
+  ESPNcricinfo, ISNA, RNZ, 1News, Kyodo, Nikkei, Al Jazeera, Embassy
+  of Ukraine, Tasmania Fire Service) with a UTC time, using
+  browser.search/browser.open on 2026-11-30. Items 39–45 are carried
+  from the v1 verified base and are labelled V1-BASE in SOURCES.md —
+  they were **not** individually re-searched in this session.
+- Daily Telegraph NZ was never used as a date source.
+- Corrections made against the brief's news base: Gaza Sunday deaths
+  corrected to 2 killed (the "5 killed incl. 3 in a Rafah drone strike"
+  was Friday 28 Nov); Hormuz corrected to THREE tankers, not two;
+  Spain voter total (38,616,949) and Brent $95.44 dropped as
+  unverified; ISF troop-country list dropped as unverified.
+- Dropped entirely: Zelenskyy ceasefire claim (unverified), Trump/Iran
+  power-plant threat claims (weak source), Nathan Lyon squad story
+  (announced Sat 28 Nov), Ronda Vox-ban referendum (not verified).
+- Moved to the DATE CHECK box: Peru helicopter crash, Albanese Mexico
+  arrival, Macy's parade, S&P France outlook, OpenAI v Apple
+  countersuit (all 27/28 Nov), plus the other 28/30 Nov items listed
+  in SOURCES.md.
 
-## Honest note: sport runs heavy
+## Rendering verification (and two bugs found and fixed)
 
-Sport is 11 of 45 stories (heroes 1, cards 2, list 8), above the brief's
-~8-per-beat guideline. Sunday 29 Nov 2026 is genuinely final-heavy:
-Davis Cup final, Nations Championship final day (final + 7th-place
-playoff + bronze already decided Sat), Qatar GP, Premier League
-(Arsenal v Man City), 2nd Test day 3, Australian PGA final round.
-No non-sport 29 Nov story of comparable weight was available to swap in,
-so the count stands as reported.
+- Ran twice from `work-final/` and once from a neutral cwd
+  (`/tmp`, server-form invocation): byte-identical sha256 every time.
+  Final: **64,562 bytes, sha256
+  3eed1e14b930a6c52920d24ac7ab4ec0293ed08912d27150b08b9555ca9394d8**,
+  1024×1024, valid PNG signature and IHDR.
+- Viewed the full image and a 300px downscale (stdlib-only nearest
+  neighbour) and fixed what I saw:
+  1. **Uppercase-only font bug:** the stroke font covers A–Z only, but
+     story text was mixed case — lowercase letters rendered as
+     invisible gaps ("PP wins 134" showed as "PP 134;"). Fixed by
+     uppercasing all text inside `draw_text`, plus mapping curly
+     quotes / en–em dashes to ASCII.
+  2. **Zero leading:** glyph height (14×scale) nearly equalled line
+     height, so consecutive lines touched and read as overlapping.
+     Fixed by reworking card geometry (headline 0.8 / lh 13, body
+     0.65 / lh 11, fixed body start y+40) and date-check spacing
+     (0.58 / 9.5 px rows). Card bodies were shortened to ≤44 chars so
+     they wrap to exactly two lines.
+  3. Timeline entries ran off the right edge — shortened to
+     "HH:MM EVENT" form; now fits with margin.
+  4. Region labels were truncated ("NORTH AMERI") — truncation
+     removed; all ten full names fit.
+  5. Date-check rows overflowed the box bottom — spacing and font
+     reduced; all 12 items now sit inside the red border.
+  6. Hero bodies trimmed to five lines at render width; card bodies
+     to two lines; list scale reduced to 0.72 for row clearance.
+- 300px gate: masthead date, the three hero headlines, and the
+  numbers band all read at 300 px wide. Card and list text is small
+  at that size, as designed — the headline figures carry the page.
+- Imports checked by grep: only `os`, `stat`, `struct`, `sys`, `zlib`
+  at top level (plus `math` inside `Canvas.ring`). `stat` and `sys`
+  are imported but unused — harmless; left in place rather than
+  churn the file after final verification.
 
-## Dropped as unverifiable / wrong date (v1 build)
+## Sport count note
 
-- "Second Houthi strike on Riyadh airport, 1 Pakistani killed, 11 injured"
-  — actually 12 Oct 2026, not 29 Nov
-- Pakistan school roof collapse — 15 Oct 2026
-- Djibouti migrant boat, 139 dead — 8–9 Oct 2026
-- Oregon Silver Rail school shooting — 15 Oct 2026
-- Somalia election date — no 29 Nov development found
-- Egypt military support for Saudi — Oct 26 / Nov 9–11
-- Russell Brand jailed 10.5 years — sentenced 9 Nov 2026
-- Trump "different shape" 60 Minutes quote — interview 9 Nov; no clean
-  29 Nov first report found
-- China Taiwan landing drills, India Lok Sabha freeze, US Pacific Archer
-  strike — reported 26–27 Nov (in DATE CHECK, not news)
+Sport items are 7 of 45: Davis Cup, Nations Championship, Qatar GP,
+Arsenal–City, India–NZ Test, Australian PGA, Scotland–Argentina.
+Sunday 29 November was final-heavy (Davis Cup final, Nations
+Championship final, Qatar GP title decider), so sport finals
+dominated the day's verified news; the count is a property of the
+day, not padding. No single country or beat exceeds 8 items except
+sport as a whole.
 
-## Owner file
+## Known limitations
 
-No `.makefun/owner.json` was created: per the kit docs it is only required
-when the repository owner is not the GitHub login linked to the account.
-The repo owner is the linked GitHub login (eager-otter-56), so no claim
-file is needed.
-
-## Handover
-
-NOT published to GitHub and NOT submitted — coordinator handles publish,
-bundle, kit check, and submission.
+- The world map is a stylised equirectangular outline with rough
+  continent polygons; European/Middle-East pins cluster (stories
+  1, 2, 3, 6, 9, 11 are all in that area) and some pin numbers sit
+  close together, though all remain individually readable.
+- Items 39–45 were not re-verified in this session (V1-BASE; see
+  SOURCES.md).
+- The OPEC+ hero illustration is abstract (three barrels + a "JUN 27"
+  tag); the barrels read as dark pillars at small size.

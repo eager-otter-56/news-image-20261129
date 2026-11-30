@@ -1,209 +1,213 @@
-# SOURCES — news-image-20261129 provisional v1 (FIXED)
-# v1 built by builder session 1 (13aaca0f-6c3e-49aa-9123-14991ffb1650),
-# 2026-11-29 ~00:15–00:45 UTC. FIXED by builder session 2 (this session),
-# 2026-11-29 ~01:00–01:35 UTC.
-# Rule: events that happened or were FIRST REPORTED on Sunday 29 Nov 2026
-# in ANY time zone. Items first reported 26–28 Nov are in DATE CHECK, not news.
-#
-# FIX NOTE: the first build sourced 16 stories to the Daily Telegraph NZ
-# "Latest" list, which recycles old stories as current. Spot-checks found
-# two stories wrong-dated by 24 days (Paraguay resignation and the France
-# 600,000 march both happened Thu 5 Nov 2026). EVERY Daily Telegraph NZ
-# story was re-verified against a primary wire or reputable outlet; all 16
-# failed and were replaced below. Daily Telegraph NZ is NO LONGER a source
-# anywhere in the entry. The two Kenya items sourced to an Instagram
-# "Newsroom Circular" were also dropped (both were Sat 28 Nov events).
+# SOURCES — news-image-20261129 (full-day final v2)
 
-## Heroes (unchanged — verified 29 Nov)
-1. SPAIN VOTES — Reuters, 29 Nov 2026, "Spain heads to polls with far right
-   in sight of power" (reuters.com, crawled 00:10 UTC 29 Nov). Polls open
-   09:00 CET (08:00 UTC), close 20:00 CET (19:00 UTC); first results ~21:00 CET.
-   38,616,949 voters (Interior Ministry); 350 Congress seats, 176 for majority;
-   final polls: PP ahead, Vox likely kingmaker. Also: Al Jazeera 28 Nov preview,
-   CGTN (Reuters) — new house meets 23 Dec; 208 of 266 Senate seats at stake.
-2. OPEC+ MEETS — OPEC press release 1 Nov (meeting date) + WSJ 28 Nov,
-   "OPEC, Allies Face Tough Choices as Surplus Builds, Hormuz Risks Persist":
-   42nd OPEC and non-OPEC Ministerial Meeting, Sun 29 Nov, 2027 quotas;
-   virtual meeting of seven core members (Saudi Arabia, Russia, Iraq, Kuwait,
-   Algeria, Kazakhstan, Oman); Brent ~$95 (WSJ, Thu). Reuters via Dawn 27 Nov:
-   likely roll-over of targets into Q1 2027 (unconfirmed — labelled CLAIM).
-3. DAVIS CUP FINAL — Reuters 28 Nov (WTBX/Gulf Times/FMT): Spain beat Great
-   Britain 2-0 Sat (Jodar d. Norrie 6-2 7-5; Alcaraz d. Fery 6-2 6-1);
-   final vs defending champions Italy, Sun 29 Nov 15:00 CET (14:00 UTC),
-   BolognaFiere. Italy chasing 4th straight title (first since 1970s USA);
-   Alcaraz on 15-match win streak; captain David Ferrer's last tie.
+Every story in the entry was re-verified against a primary wire in the
+builder session of 2026-11-30, unless marked **V1-BASE**. All times UTC.
+Date rule: only events that happened or were first reported on Sunday
+29 November 2026 (any time zone). Daily Telegraph NZ was never used as a
+date source.
 
-## Cards / list — first reported 29 Nov (Sunday editions / wires)
-4. Israel coalition talks — France 24 via EuropeSays 28 Nov roundup: Likud and
-   Eisenkot teams due to hold coalition talks Sun 10:00 local (08:00 UTC).
-5. Duterte ICC trial — The Manila Times, Sun 29 Nov headlines: trial opens
-   Mon 30 Nov before Trial Chamber III; prosecutors expect ~100 witnesses.
-6. 30 Filipinos lured to Russia — The Manila Times, 29 Nov: forced into
-   month-long military training; inter-agency rescue bid under way.
-7. NATIONS CHAMPIONSHIP FINAL — AP, 28 Nov preview + The Times fixture list:
-   France v South Africa, inaugural Nations Championship final, Twickenham,
-   Sun 29 Nov 16:40 GMT (16:40 UTC). France beat South Africa 21-19 in Paris
-   a fortnight earlier; winner finishes 2026 as world No. 1.
-8. SWISS VOTE — Swissinfo, 28 Nov preview ("Swiss voters to decide on arms
-   exports rules and VAT increase"): national ballot Sun 29 Nov on four
-   proposals — noisy-fireworks restrictions, easing war-materiel export rules,
-   VAT +0.4pp to fund the 13th pension, ending the marriage tax penalty.
-   Polls (gfs.bern, 18 Nov): fireworks ban 63% yes; arms exports 49/46.
-9. HONDURAS BUS CRASH — Reuters, 29 Nov (article crawled 00:10 UTC 29 Nov):
-   at least 9 killed, 28 injured when a bus plunged into a ravine in
-   Comayagua department. NOTE: the crash itself happened Sat 28 Nov local
-   (Honduras); it is included because Reuters FIRST REPORTED it Sun 29 Nov.
-10. METS SIGN VESIA — Reuters / Field Level Media, 29 Nov (crawled 00:44 UTC):
-    New York Mets agree a three-year, $39m contract with left-hander Alex
-    Vesia, 30, ex-Dodgers (2.66 ERA in 367 appearances).
-11. Holodomor memorial, Jerusalem — Embassy of Ukraine invitation, 23 Nov:
-    ceremony Sun 29 Nov 15:00, Wohl Rose Park, Jerusalem.
-12. MOSGIEL BIKE CRASH — RNZ, Sun 29 Nov: motorcyclist critically injured in
-    a crash with a car on Henley Rd, south of Mosgiel, ~10:50 NZDT
-    (21:50 UTC Sat 28 Nov); three patients, one airlifted in critical
-    condition; also a second bike crash the same morning closed the Otira
-    Highway near Arthur's Pass (see #41).
-13. SYDNEY 'PUBLIC ENEMY' — The Sunday Telegraph (Sydney), Sun 29 Nov front
-    page: "PUBLIC ENEMY — extremist in police beheading threat 'for ISIS'
-    gets taxpayer home subsidy".
-14. QATAR GP — F1 / Sportradar schedule + Glasgow Times qualifying report:
-    race Sun 29 Nov 19:00 +03 (16:00 UTC), Lusail; George Russell on pole
-    (1:21.695), Mercedes front row, Verstappen P6. (Pole set Sat 28 Nov;
-    the race itself is the 29 Nov event.)
-15. SCOOTER DEATH — Otago Daily Times, Sun 29 Nov: elderly man seriously
-    injured in Mosgiel on Sat 28 Nov when a light truck hit his mobility
-    scooter died Sun 29 Nov at Dunedin Hospital.
-23. TASS surgeon — The Jerusalem Post, 29 Nov 01:33: TASS reports a surgeon
-    killed in the 12 Nov Nasser Hospital strike was a Russian-Palestinian
-    dual citizen (strike itself 12 Nov; the identification is the 29 Nov news).
-26. SSS/GSIS pensions — The Manila Times, 29 Nov: P45.26bn in 13th-month +
-    Dec pensions from 1 Dec; 4.1m pensioners.
-27. KENYA STATE HOUSE — The Sunday Standard, Sun 29 Nov front page:
-    "WASTEFUL" — Presidency plans Sh8.4bn on State House / lodge renovations
-    in 2027/28 while hospitals strike and universities face funding disputes.
-28. KENYA–DRC THAW — The Weekly Review, Sun 29 Nov edition: "Ruto,
-    Tshisekedi bury the hatchet" — renewed Kenya-DRC ties over Kabila.
-29. Philippines: P45.26bn pensions — The Manila Times, 29 Nov (see #26).
-30. ASEAN flags South China Sea dangers — The Manila Times, 29 Nov.
-31. Macy's 100th parade gets a 2nd chance — The Manila Times, 29 Nov.
-32. Wildfires raze homes on Aussie island — The Manila Times, 29 Nov.
-33. Seoul watches for Kim China visit — The Manila Times, 29 Nov.
-34. India widens tainted water crackdown — The Manila Times, 29 Nov.
-35–39. India (Daily Jagran school-assembly headlines, 29 Nov): Ayodhya–
-    Janakpur train bookings open; SC clears Hockey India elections, restores
-    Odisha membership; Centre approves Rs 11,000 crore manufacturing scheme;
-    Rahul/Akhilesh/Mamata in 'Constitution Protection March' 12 Dec, Bhopal;
-    Ayaan Vaziralli wins first PSA Tour title (beat Egypt's Hassan Menshawy 3-1).
-40. Nathan Lyon dropped — Daily Jagran, 29 Nov: 13-year reign as Australia's
-    top spinner ends; dropped from four-Test series vs New Zealand.
-16–22, 24, 25. Spain / OPEC+ / Davis Cup sub-facts — Reuters 29 Nov preview,
-    WSJ 28 Nov, Gulf Times (final-day context for the three heroes).
-18. ARSENAL v MAN CITY — Premier League fixtures, Sun 29 Nov 17:30 CET
-    (16:30 UTC): the day's headline league fixture, Arsenal host Man City.
-41. ARTHUR'S PASS CRASH — 1News, Sun 29 Nov: car vs motorbike on the Otira
-    Highway (SH73) at Deaths Corner near Arthur's Pass just before 11:00 NZDT
-    (22:00 UTC Sat 28 Nov); rider moderate injuries, airlifted to Christchurch.
-42. INDIA v NZ TEST — Reuters, 29 Nov 00:18:32 UTC: India 206-8 at lunch on
-    day three of the second Test in Christchurch, in reply to NZ's 356.
-43. SCOTLAND v ARGENTINA — Nations Championship 7th-place playoff, Sun
-    29 Nov 13:10 GMT (13:10 UTC), Twickenham (The Times fixture list).
-44. AUSTRALIAN PGA — Golf Australia / Golfweek, 28 Nov: Nicolai von
-    Dellingshausen leads by 3 at -16 into Sunday's final round at The Lakes,
-    Sydney; Alex Noren -13; final group tees off 12:15 AEDT Sun (01:15 UTC).
-45. VICTORIA FLOODS — VicEmergency, warning posted Sun 29 Nov (issued 28 Nov):
-    flooding forecast to begin late Sunday morning and peak Sunday afternoon.
+## Heroes
 
-## Numbers band (all verified 29 Nov)
-- 38,616,949 voters in Spain (Reuters / Interior Ministry).
-- 176 seats for a majority (Reuters).
-- $95 Brent crude (WSJ, Fri close).
-- 9 dead in Honduras bus crash (Reuters, 29 Nov).
-- 100 Duterte trial witnesses (Manila Times, 29 Nov).
-- 206-8 India at lunch, day 3 (Reuters, 29 Nov 00:18 UTC).
+1. **Spain swings right** — Reuters (EFE via Reuters), Sun 29 Nov.
+   PP 134 seats (132 + UPN 2), PSOE 116, Vox 52 (up 19 on 2023's 33);
+   PP+Vox+UPN bloc 186, over the 176 majority. Sánchez conceded and
+   called Feijóo to congratulate him. Vox enters national government
+   for the first time since Franco.
+2. **OPEC+ defers 2027 quotas** — Reuters, Sun 29 Nov. 42nd ministerial
+   meeting ended with no new 2027 quotas; decision deferred to 6 June
+   2027; capacity talks to end March 2027; existing targets held for
+   Q1 2027 per delegates. Iraq challenged the DeGolyer & MacNaughton
+   capacity review; seven core members warned on shipping and
+   infrastructure attacks.
+3. **Italy win fourth Davis Cup** — Reuters / ATP, Bologna, Sun 29 Nov.
+   Italy beat Spain 2-1, fourth straight title (first since USA
+   1968–72). Musetti d. Jodar 6-7(4) 6-2 6-1; Alcaraz d. Cobolli 6-2
+   7-6(4); Musetti/Vavassori d. Alcaraz/Granollers 6-2 7-5 in the
+   doubles. 17 straight Davis Cup ties won by Italy.
 
-## DATE CHECK (deliberately excluded — other days, named in the image)
-- Taiwan local elections + nuclear referendum — Sat 28 Nov (KMT 11/22;
-  referendum passed 62%: 7,434,677 yes vs 4,557,768 no).
-- LA M5.0 quake off Manhattan Beach — Sat 28 Nov 09:30 PT (17:30 UTC).
-- Kunar school blast, Asadabad — Sat 28 Nov (10 killed, ~110 wounded).
-- Gaza: funerals for 2 MSF watchmen — Sat 28 Nov (strike Fri night; MSF toll 17).
-- Riyadh airport strike, 12 killed / 309 injured — Sat 28 Nov.
-- Ukraine: Russia says 1,246 drones downed overnight; 7 killed in Nizhyn —
-  Sat 28 Nov (AP/CNA).
-- Myanmar wedding airstrike, ~21 killed incl. 5 children — Sat 28 Nov (AFP).
-- Albania: Tirana Independence Day clashes, 35 injured — Sat 28 Nov (Reuters).
-- UK DWP cyber-attack confirmed — Sat 28 Nov (published 20:21 UTC).
-- NZ official election results — Fri 27 Nov (coalition 65/130, one short).
-- US disables M/V Pacific Archer (Gulf of Oman) — Thu 26 Nov, announced Fri 27 Nov.
-- UK net migration 77,000 (ONS) — Thu 26 Nov.
-- Erdogan signs Mecca defence pact — Fri 27 Nov.
-- Victoria state election (Labor routed, Jess Wilson premier-elect) — Sat 28 Nov.
-- Canary Islands migrant boat, 14 dead — Sat 28 Nov (Reuters).
-- Solomon Islands–Australia security treaty signed — Wed 25 Nov.
-- Iran singer Parastoo Ahmadi flogged 74 times — Mon 23 Nov.
-- WA bans Deloitte for 3 months over AI report — Wed 25 Nov.
-- Queensland cliff rescue, Magnetic Island — Tue 24 Nov.
+## Cards (4–15)
 
-## DROPPED as unverifiable / wrong date (never used) — v1 build
-- "Second Houthi strike on Riyadh airport, 1 Pakistani killed, 11 injured" —
-  actually 12 Oct 2026 (BBC/France 24, Oct 11–12), NOT 29 Nov.
-- Pakistan school roof collapse (Peshawar) — 15 Oct 2026.
-- Djibouti migrant boat, 139 dead — capsized 8–9 Oct 2026.
-- Oregon Silver Rail school shooting — 15 Oct 2026.
-- Somalia election date — no 29 Nov development found (court ruling 5 Nov;
-  commission dates 15 Apr / 15 May 2027).
-- Egypt military support for Saudi — pledge Oct 26 / FM confirmation 9–11 Nov.
-- Russell Brand jailed 10.5 years — sentenced Mon 9 Nov 2026.
-- Trump "different shape" 60 Minutes Ukraine quote — interview 9 Nov; later
-  reports recycle the quote; no clean 29 Nov first report found.
-- China Taiwan landing drills (Reuters) — reported 27 Nov.
-- India Lok Sabha seat-freeze proposal — Cabinet approved Fri 27 Nov.
-- US Pacific Archer — see DATE CHECK (26/27 Nov).
+4. **France snatch it at the death** — Reuters 18:55 UTC, Twickenham.
+   France 40-34 South Africa, inaugural Nations Championship final.
+   Attissogbe last-play try (80+5) with France down to 13 men.
+   South Africa cried foul over a late scrum call (assistant coach
+   Felix Jones). Ramos 8/8 kicks.
+5. **Antonelli wins in Qatar** — Reuters, Lusail, Sun 29 Nov. Antonelli
+   (Mercedes) won, 10th win of the season; Russell 2nd (+31.476 s,
+   debris damage); Piastri 3rd; Verstappen 4th — confirming Verstappen
+   as championship runner-up. Ferrari sealed 2nd in constructors
+   (Hamilton 6th, Leclerc 7th).
+6. **Swiss back arms-export easing** — Swissinfo / Federal Statistical
+   Office, Sun 29 Nov. Arms-export easing YES 54.3% (1,439,715 v
+   1,212,223, turnout 48%); loud-fireworks ban YES 59.8%; VAT hike
+   for the 13th pension NO 55.2%; marriage-tax initiative NO 58.9%.
+   Direct exports to Ukraine stay banned.
+7. **Arsenal hold City 2-2** — Reuters, Emirates, Sun 29 Nov. Haaland
+   34', Havertz 40', Fernández 48', Timber 83'. City denied a late
+   penalty (Gyökeres handball, VAR: natural position). Arsenal stay
+   six points clear, 29 pts, 12 games.
+8. **NZ on top in Christchurch** — ESPNcricinfo, day 3, Sun 29 Nov.
+   India 246 all out (Jurel 88, Jamieson 4-69); NZ 133/3 at stumps,
+   lead 243 (Conway 51, Ravindra 46*). Akash Deep concussion, Prasidh
+   Krishna substitute.
+9. **Gaza force pilot approved** — Reuters, Sun 29 Nov. Israeli cabinet
+   approved entry of an initial pilot of the International
+   Stabilization Force into Gaza to disarm Hamas. No start date yet.
+   Kushner called it "a positive step".
+10. **Three tankers hit mines** — IRGC via ISNA 10:37 UTC; Al Jazeera
+    liveblog, Sun 29 Nov. IRGC Navy: two tankers hit mines early Sunday
+    (one supertanker, 2M+ barrels crude, north of Khasab), a third
+    exploded off Ghanam Island in the afternoon. Iran warns Hormuz
+    stays closed until its conditions are met. Saudi-led coalition
+    struck Houthi-held Ras Isa port; Houthi claims on Jeddah port are
+    labelled CLAIM.
+11. **Kharkiv factory hit** — Reuters, Sun 29 Nov. Russia says it struck
+    a Philip Morris tobacco factory in Kharkiv, claiming it made
+    ammunition — CLAIM. Missile attack injured 11 incl. 2 children;
+    2 killed in Vinnytsia.
+12. **Bus plunges into ravine** — Reuters. Crash Sat 28 Nov local
+    (Comayagua), first reported Sun 00:10 UTC. At least 9 killed,
+    28 injured; bus hit a pickup and fell into a ravine. Driver Eddie
+    Sáenz among the dead.
+13. **Duterte trial opens Monday** — Manila Times; ICC Q&A; Nikkei
+    23:11 UTC, Sun 29 Nov. Trial opens Mon 30 Nov before Trial Chamber
+    III; prosecutors expect ~100 witnesses; first five witnesses
+    Nov 30–Dec 18; hearings through April 2027.
+14. **German outsider takes PGA** — AP / Golf Australia, The Lakes,
+    Sydney, Sun 29 Nov. Nicolai von Dellingshausen won the Australian
+    PGA at 16 under, by two shots (final round 72); first German
+    winner; Haydn Barron, Kiradech Aphibarnrat, Nicolai Højgaard tied
+    2nd at 14 under; earns first US PGA Championship start.
+15. **Pakistan troops to Saudi** — Anadolu 08:44 UTC, Sun 29 Nov.
+    Deployment announced Sunday (send-off ceremony Sat 28 Nov) under
+    the Mecca Joint Defence Agreement, amid escalating Houthi attacks
+    on Saudi Arabia.
 
-## DROPPED in the fix (builder session 2) — Daily Telegraph NZ was recycling
-Every item below came from the Daily Telegraph NZ "Latest" list in v1 and
-failed re-verification against a primary wire / reputable outlet.
-- #7 "Key Saudi oil pipeline hit in new attack" — NO such attack on 29 Nov.
-  The real attacks were on refineries: Houthi claims on Ras Tanura (Wed 25 Nov)
-  and Jazan (Thu 26 Nov, 1 Nepalese worker killed); Reuters 28 Nov reported
-  Saturday interceptions + a Hawiyah gas-plant claim. Replaced by #7 Nations final.
-- #8 "600,000 march in France against Macron" + numbers band "600,000
-  MARCHERS IN FRANCE" — the 600,000 march was Thu 5 Nov 2026 (Interior
-  Ministry figure). Replaced by #8 Swiss vote. (Sat 28 Nov French protests
-  drew 44,500 — also not 29 Nov.)
-- #9 "Paraguay president quits over banking crisis" — President Santiago Peña
-  resigned Thu 5 Nov 2026 (Ueno Bank collapse; Senate removed him Fri 6/7 Nov).
-  Replaced by #9 Honduras bus crash.
-- #10 "AI data-centre protests sweep Europe" / "Protesters storm Microsoft
-  data centre in Amsterdam" — the Amsterdam break-in was Fri 6 Nov 2026
-  (Geef Tegengas; 150–200 detained); the Europe-wide "Stop Dirty Data Centres"
-  mobilisation was 6–7 Nov. Replaced by #10 Mets signing.
-- #12 "Six rescued after boat sinks" — the Mt Maunganui rescue happened Sat
-  28 Nov afternoon NZDT (3 adults, 3 children; 1News/RNZ 28 Nov). Replaced by
-  #12 Mosgiel bike crash (Sun 29 Nov).
-- #13 "Biden's 'startlingly dull' memoir flops — 21,000 copies" — AP/Circana
-  first-week sales story published Fri 27 Nov 2026. Replaced by #13 Sunday
-  Telegraph 'PUBLIC ENEMY'. Numbers-band tile replaced by 206-8 (India).
-- #14 "Dai Henwood dies, 48" — died Tue 10 Nov 2026, Auckland Hospital.
-  Replaced by #14 Qatar GP.
-- #15 "Minister confirms no taxpayer-funded bailout coming for RNZ" —
-  caretaker media minister Paul Goldsmith confirmed this Mon 9 Nov 2026.
-  Replaced by #15 Mosgiel scooter death (Sun 29 Nov).
-- #18 "Spain: 163,000 ballots suspended" — the Supreme Court suspension of
-  'grandchildren law' voters dates to ~20 Nov, with JEC rules Thu 26 Nov;
-  not a 29 Nov first report. Replaced by #18 Arsenal v Man City.
-- #24/#25 (SOURCES numbering) "Kenya: Ruto launches KSh 3.3bn road project" /
-  "Karua declares 2027 presidential bid" — both happened Sat 28 Nov (Ruto's
-  Busia tour; Karua's Limuru declaration; People Daily / Radio47, 28 Nov).
-  Replaced by #27 Sunday Standard 'WASTEFUL' and #28 Weekly Review
-  Ruto–Tshisekedi thaw (both 29 Nov editions).
-- #41 "Prebbleton crash, police seek witnesses" — Sat 28 Nov 09:30 NZDT.
-  Replaced by #41 Arthur's Pass crash (Sun 29 Nov).
-- #42 "Auckland FC's winless run finally ends" — Sat 28 Nov (3-2 at Central
-  Coast Mariners, Bidois 90+4). Replaced by #42 India v NZ Test, day 3.
-- #43 "Brentford thrash Man Utd in Pochettino's home debut" — Sat 28 Nov
-  (4-0 at Old Trafford, Reuters). Replaced by #43 Scotland v Argentina.
-- #44 "All Blacks claim Nations Championship bronze" — Sat 28 Nov (26-8 v
-  England at Twickenham, Reuters). Replaced by #44 Australian PGA final round.
-- #45 "RNZ deficit forces job cuts, errors blamed" — the $11.8m deficit was
-  revealed Mon 9 Nov 2026 (58 job cuts). Replaced by #45 Victoria flood warnings.
+## Also on Sunday (16–38)
+
+16. Crete migrants — Reuters; Al Jazeera 19:25 UTC, Sun 29 Nov.
+    ~1,700 rescued or arrived in 48 hours; 190 rescued Sunday
+    (Frontex drones); 2 bodies recovered on Gavdos; ~2,500 migrants
+    on Crete; Greece called it the "most difficult" 48 hours of the
+    year.
+17. Kim China visit — Kyodo, reported 09:52 UTC, Sun 29 Nov. Kim may
+    visit China early December for a Xi summit, several cities;
+    screens erected overnight 28 Nov along the Dandong railway.
+    Neither Beijing nor Pyongyang has announced it — labelled
+    REPORTED/CLAIM. South Korean President Lee said 29 Nov it is hard
+    to predict.
+18. M23 violence — Al Jazeera Inside Story 19:34 UTC, Sun 29 Nov.
+    Rebranded M23 unleashed a new wave of violence; nearly 500,000
+    displaced; army fighting a Kabila-led coalition; Ebola outbreak
+    ongoing.
+19. Guatemala colonel — Al Jazeera 19:34 UTC, Sun 29 Nov (announced
+    Sat by AJR/ODHAG). Retired colonel Otto Guillermo Eduardo Noack
+    Sierra, 73, arrested; accused of killings/disappearances of at
+    least 400 Ixil Maya in 1982.
+20. Ebola deaths pass 6,000 — DR Congo government data, Sun 29 Nov.
+21. Swiss cantonal votes — Swissinfo, Sun 29 Nov. Valais narrowly
+    rejected a CHF 22/hr minimum wage; Lucerne lowered the
+    petition-signing age from 18 to 14.
+22. Scotland lose 34-26 to Argentina — Reuters, Sun 29 Nov, 7th-place
+    playoff, Nations Championship.
+23. 30 Filipinos lured to Russia — Manila Times, Sun 29 Nov.
+24. Victoria flood warnings — Bureau of Meteorology, Sun 29 Nov.
+    Moderate flood warnings for the Loddon, Avoca (Vic) and Meander
+    (Tas); final flood watch issued 12:49 AEDT.
+25. Kenya State House Sh8.4bn — **V1-BASE** (see note below).
+26. Gaza Sunday deaths — Anadolu; Al Jazeera liveblog, Sun 29 Nov.
+    2 killed Sunday (a 16-year-old boy and a young man, drone strikes
+    on a tent area and a university shelter); Gaza health ministry
+    total since the ceasefire 1,720. (The brief's "5 killed incl. 3 in
+    a Rafah drone strike" was Friday 28 Nov — corrected.)
+27. Netanyahu–Eisenkot unity talks end without a deal — AP; Haaretz
+    14:26 IST, Sun 29 Nov. ~2 hours in Tel Aviv; no further meetings
+    planned; Eisenkot tasked with forming a government by 6 Dec.
+28. Holodomor memorial, Jerusalem — Embassy of Ukraine, Sun 29 Nov
+    15:00. Ceremony at the Wohl Rose Garden monument; flowers and
+    wheat ears laid.
+29. Mosgiel bike crash — RNZ / NZ Police, Sun ~10:50am. Motorcyclist
+    critically injured, Henley Rd south of Mosgiel, car vs motorbike.
+30. Arthur's Pass crash — RNZ / 1News / NZ Police, Sun ~10:50am.
+    Motorcyclist moderately injured, Deaths Corner, Otira Highway,
+    car vs motorbike.
+31. Sunday Telegraph "PUBLIC ENEMY" — Daily Telegraph (Sydney) front
+    page, Sun 29 Nov. Extremist in a police beheading threat "for
+    ISIS" gets a taxpayer home subsidy.
+32. SSS/GSIS pensions — Manila Times, Sun 29 Nov. SSS to release
+    P45.26bn in 13th-month + December pensions to 4.1M+ pensioners
+    from Dec 1 (P25.33bn Dec 1, P19.88bn Dec 4); GSIS Christmas cash
+    gift raised from P10,000 to P15,000.
+33. ASEAN South China Sea warning — Manila Times, Sun 29 Nov. ASEAN
+    raised concern over land reclamation, dangerous activities and
+    serious incidents in the South China Sea; Code of Conduct talks
+    with China monthly since Nov 2025.
+34. Flinders Island wildfire — 7NEWS / ABC Hobart / Tasmania Fire
+    Service, Sun 29 Nov. 15,000+ ha burned; ~9 structures
+    damaged/destroyed incl. 2 homes; Premier Jeremy Rockliff visited
+    Sunday; ~75% of the perimeter controlled.
+35. Kamchatka quake — Russian Geophysical Service / USGS. M6.2 (RGS)
+    at 01:15 local Sun 29 Nov = 13:15 UTC Sat 28 Nov; depth 189 km;
+    USGS put it at 6.7; no tsunami; intensity 3 in
+    Petropavlovsk-Kamchatsky. Included as a 29 Nov local-time event,
+    with the magnitude discrepancy noted.
+36. Spain house convenes 23 Dec — Reuters, Sun 29 Nov.
+37. Trump welcomes Spain result; Meloni congratulates Feijóo and
+    Abascal — Reuters, Sun 29 Nov.
+38. Kushner calls Gaza force pilot "a positive step" — Reuters,
+    Sun 29 Nov.
+
+## Items 39–45 — V1-BASE transparency note
+
+Items 39–45 (JPost identifies surgeon in TASS report; Kenya–DRC thaw;
+Seoul watches Kim trip; India cracks down after tainted-water deaths;
+Ayodhya–Janakpur train bookings open to pilgrims; Hockey India
+elections cleared; Ayaan Vaziralli wins first PSA squash title) are
+carried from the v1 verified base supplied in the coordinator brief.
+They were verified in the v1 build session and were **not**
+individually re-searched in this session. They are included on that
+basis and are labelled as such here.
+
+## Numbers band
+
+134 PP seats; 116 PSOE seats; 52 Vox seats; 186 PP+Vox bloc — Reuters.
+40-34 France win — Reuters 18:55 UTC. 54.3% Swiss arms YES —
+Swissinfo / Federal Statistical Office. 243 NZ lead — ESPNcricinfo.
+1,700 Crete in 48h — Reuters / Al Jazeera 19:25 UTC.
+
+## UTC timeline
+
+- 00:10 — Honduras crash first reported (Reuters)
+- 02:35 — Kamchatka M6.2 quake reported (Russian Geophysical Service)
+- 08:44 — Pakistan troops announced (Anadolu)
+- 09:52 — Kim China visit reported (Kyodo)
+- 10:37 — IRGC: two tankers hit mines (ISNA)
+- 15:00 — Jerusalem Holodomor ceremony held (Embassy of Ukraine)
+- 18:55 — France win Nations final (Reuters)
+- 23:11 — Duterte trial preview (Nikkei)
+
+## DATE CHECK box (deliberately excluded — other days)
+
+Taiwan local elections + nuclear vote — Sat 28 Nov. LA M5.0 quake —
+Sat 28 Nov. Kunar school blast, 10 killed — Sat 28 Nov. Nizhyn
+strike, 7 killed — Sat 28 Nov. Myanmar wedding airstrike, 21 killed
+— Sat 28 Nov. Albania Tirana clashes, 35 hurt — Sat 28 Nov. UK DWP
+cyber-attack confirmed — Sat 28 Nov. Macy's 100th parade held —
+Sat 28 Nov. S&P France outlook cut — Fri 27 Nov. OpenAI v Apple
+countersuit filed — Fri 27 Nov. Peru helicopter crash, 8 killed —
+Fri 27 Nov. Duterte trial itself opens — Mon 30 Nov.
+
+## Dropped during verification (not in the entry)
+
+- "Zelenskyy accepting a Ukraine ceasefire" — unverified, dropped.
+- Trump/Iran power-plant threat claims — weak source, dropped.
+- Nathan Lyon dropped from the Ashes squad — squad named Sat 28 Nov,
+  dropped as a story.
+- Ronda referendum on banning Vox — not verified, dropped.
+- The brief's "38,616,949 voters" (Spain) — not verified, not used.
+- Brent $95.44 Friday settle — not verified, not used.
+- Brief's list of ISF troop-contributing countries (Morocco, Kosovo,
+  Albania, Kazakhstan, Uganda) — not verified by this session, not used.
+- Peru helicopter crash, UN rapporteur Albanese arrival in Mexico City,
+  Macy's parade, S&P France outlook, OpenAI v Apple countersuit —
+  all verified as 27/28 Nov items; moved to the DATE CHECK box.
