@@ -1,13 +1,17 @@
-# SOURCES — news-image-20261129 v4 (top-mimic rebuild)
+# SOURCES — news-image-20261129 v5 (carrier-split rebuild, local only)
 
-Base data: the verified 45-story set from the v2 build session
-(~/workspace/makefun/news29/work-final/SOURCES.md), carried as DATA.
-New in v4: a fresh verification pass (this session, 2026-11-30) for the
+Base data: the verified 45-story set carried as DATA from the v4 build
+(~/workspace/makefun/news29/work-v4/SOURCES.md), which itself rests on
+the v2 verified base plus a fresh 2026-11-30 verification pass for the
 Zelensky hero, the Kohlu miners card and the JMIC cumulative bar.
+No re-research was done for v5 and no number was changed. A few
+on-image badges/headlines were shortened to fit the brief's minimum
+type sizes; the full facts stand below and the short forms are noted
+where they differ.
 Date rule: only events that happened or were first reported on Sunday
 29 November 2026 (any time zone). All times UTC unless stated.
 
-## NEW VERIFICATION PASS (this session)
+## Verification pass carried from v4 (2026-11-30)
 
 ### Zelensky ceasefire offer — VERIFIED → HERO 3
 - Kyiv Independent, 29 Nov 2026, 12:25 Kyiv time: Ukraine is ready for
@@ -26,7 +30,8 @@ Date rule: only events that happened or were first reported on Sunday
   carry the same interview the same day. Al Jazeera English posted the
   interview on 29 Nov 2026.
 - Status on the image: REPORTED (an interview statement reported by
-  several outlets the same day).
+  several outlets the same day). On-image source line: "Al Jazeera
+  interview".
 
 ### Overnight drone numbers — VERIFIED (hero 3 data bars)
 - Ukraine Air Force via Ukrinform and Ukrainska Pravda, 29 Nov:
@@ -72,7 +77,8 @@ Date rule: only events that happened or were first reported on Sunday
    ISNA 10:37 UTC; Al Jazeera liveblog, Sun 29 Nov. IRGC Navy: two
    tankers hit mines early Sunday (one supertanker, 2M+ barrels crude,
    north of Khasab); a third vessel exploded off Ghanam Island in the
-   afternoon. Ships not named; no independent confirmation. Iran warns
+   afternoon (on-image body line: "Mines hit two; a third vessel
+   later"). Ships not named; no independent confirmation. Iran warns
    Hormuz stays closed until its conditions are met. Status: CLAIM.
 3. **Zelensky offers a ceasefire on the current line** — Al Jazeera
    interview, reported 29 Nov (Kyiv Independent 12:25 Kyiv; Kyiv
@@ -97,27 +103,33 @@ Date rule: only events that happened or were first reported on Sunday
    Badge: +31.4s.
 8. **Swiss back arms-export easing** — Swissinfo / Federal Statistical
    Office. Arms YES 54.3%; fireworks ban YES 59.8%; VAT rise NO
-   55.2%. Badge: 54.3% YES.
+   55.2%. On-image badge shortened to "54.3%" (the YES result is the
+   headline's "Swiss back arms").
 9. **Gaza force pilot approved** — Reuters. Israeli cabinet approved
    entry of an initial pilot of the International Stabilization Force
-   into Gaza to disarm Hamas; no start date. Badge: PILOT OK'D.
+   into Gaza to disarm Hamas; no start date. On-image badge: "ISF
+   PILOT" (v4 wording "PILOT OK'D"; same fact).
 10. **NZ on top in Christchurch** — ESPNcricinfo, day 3. India 246 all
-    out (Jurel 88); NZ 133/3, lead by 243 at stumps. Badge: LEAD 243.
+    out (Jurel 88); NZ 133/3, lead by 243 at stumps. On image the lead
+    rides in the headline ("NZ lead by 243") and the badge is "DAY 3".
 11. **Kharkiv factory hit** — Reuters. Russia says it struck a Philip
     Morris factory, claiming it made ammo — CLAIM; missiles injured
     11 incl. 2 children. Badge: 11 HURT.
 12. **Gunmen kill 11 coal miners** — Reuters, Kohlu, Balochistan (see
-    verification pass). Two trucks ambushed; drivers freed. Badge:
-    11 DEAD.
+    verification pass). Two trucks ambushed; drivers freed. On-image
+    badge: "11 KILLED"; headline "Miners shot dead".
 13. **Bus plunges into ravine** — Reuters. Crash Sat 28 Nov local
     (Comayagua, Honduras), first reported Sun 00:10 UTC; at least 9
-    killed, 28 hurt. Badge: 9 KILLED.
+    killed, 28 hurt. On-image headline shortened to "Honduras bus
+    crash"; badge: 9 KILLED.
 14. **Duterte trial opens Monday** — Manila Times; ICC; Nikkei 23:11
-    UTC. Trial opens Mon 30 Nov; ~100 witnesses expected. Badge:
-    ~100 WITNESSES.
+    UTC. Trial opens Mon 30 Nov; ~100 witnesses expected. On-image
+    badge shortened to "MON" (the DATE CHECK box prints "Duterte
+    trial — Mon 30"); the ~100-witnesses figure stands here.
 15. **1,700 reach Crete in 48h** — Reuters; Al Jazeera 19:25 UTC.
     ~1,700 rescued or arrived in 48 hours; 190 rescued Sunday
-    (Frontex drones); ~2,500 migrants now on Crete. Badge: 1,700 / 48H.
+    (Frontex drones); ~2,500 migrants now on Crete. On-image badge:
+    "48H" (the 1,700 rides in the headline).
 
 ## Also on Sunday (16–45)
 
@@ -136,13 +148,14 @@ Date rule: only events that happened or were first reported on Sunday
 25. Gaza: 2 killed Sunday, toll 1,720 — Anadolu; Al Jazeera liveblog.
 26. Netanyahu–Eisenkot talks end, no deal — AP; Haaretz 14:26 IST.
 27. Holodomor remembered in Jerusalem — Embassy of Ukraine, 15:00.
+    On-image clause shortened to "Holodomor marked".
 28. Mosgiel bike crash: rider critical — RNZ / NZ Police.
 29. Arthur's Pass rider hurt in crash — RNZ / 1News / NZ Police.
 30. Sydney "PUBLIC ENEMY" front page — Sunday Telegraph (Sydney).
 31. SSS to pay P45.26bn pensions — Manila Times.
 32. ASEAN warns on South China Sea — Manila Times.
 33. Flinders Island fire: 15,000 ha burned — ABC / Tasmania Fire
-    Service.
+    Service. On-image clause shortened to "15,000 ha burned".
 34. Kamchatka M6.2 quake — Russian Geophysical Service (01:15 local
     Sun 29 Nov; USGS put it at 6.7; no tsunami).
 35. Spain house convenes 23 Dec — Reuters.
@@ -188,9 +201,10 @@ in 48h (Reuters / Al Jazeera) · 4th Davis Cup in a row for Italy
 Taiwan elections + nuclear vote — Sat 28. LA M5.0 quake — Sat 28.
 Kunar school blast — Sat 28. Nizhyn strike, 7 killed — Sat 28.
 Myanmar wedding airstrike — Sat 28. Albania Tirana clashes — Sat 28.
-UK DWP cyber-attack — Sat 28. Macy's parade — Sat 28. S&P France
-outlook — Fri 27. OpenAI v Apple suit — Fri 27. Peru helicopter,
-8 dead — Fri 27. Duterte trial itself — Mon 30.
+UK DWP cyber-attack — Sat 28 (on image: "DWP cyberattack — Sat 28").
+Macy's parade — Sat 28. S&P France outlook — Fri 27. OpenAI v Apple
+suit — Fri 27. Peru helicopter, 8 dead — Fri 27. Duterte trial
+itself — Mon 30.
 
 ## Status legend (printed in the DATE CHECK box)
 

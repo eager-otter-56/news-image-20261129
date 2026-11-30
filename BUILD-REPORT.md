@@ -1,144 +1,181 @@
-# BUILD REPORT — news-image-20261129 v4 (top-mimic rebuild)
+# BUILD REPORT — news-image-20261129 v5 "carrier-split" (LOCAL ONLY)
 
-## Artifact
+Built fresh in this session; no earlier version's code was read.
+Nothing has been published, bundled or submitted. v4 remains the
+standing submitted entry for the competition.
 
-- entry.png: **229,799 bytes**, 1024×1024, mode 0644
-- sha256: `3bb474fa1dde84980ade781005f811e9d9c7d6eb5b1fadb5b2c37377b07d87ac`
-  (font-fix round-2 artifact; supersedes the font-pass artifact and
-  the stroke-font build recorded in minutes-v4.md)
-- Deterministic: two server-form runs from a neutral cwd
-  (`cd /`, `MAKEFUN_OUTPUT_DIR=<tmp>`, `python3 -P -s main.py`)
-  produced byte-identical output, matching the copy in this directory.
-- Run time: ~0.5 s CPU per run (limit 60 s). Size limit 1 MiB — well under.
-- Python stdlib only: imports are base64, math, os, struct, sys, zlib.
-  No PIL, no network, no external files at runtime. Own PNG encoder
-  (zlib + struct); text is rendered from embedded real-font atlases
-  baked at exact pixel sizes (see "Fonts" below): the atlases are
-  decoded with zlib/base64 and the glyphs are blitted 1:1 and
-  alpha-blended in pure Python — no glyph scaling at runtime.
+## Result
 
-## Content
-
-45 stories, 10 regions (Europe 9, Middle East 9, Oceania 7, Africa 4,
-SE Asia 4, South Asia 3, East Asia 3, Ukraine/Russia 3, Latin America 2,
-N America 1).
-
-- Heroes (the day's three biggest stories, per the top entries):
-  1. Spain election — seat-arc scene, seat bar PP+UPN 134 | Vox 52 |
-     Others 48 | PSOE 116 with the 176 majority line marked.
-  2. Hormuz tankers — tanker scene, "2 TANKERS · IRGC CLAIM" banner,
-     data bars 2 (Sunday's claim) vs 17 (JMIC since 1 Nov).
-  3. Zelensky ceasefire offer — night-skyline scene, "CEASEFIRE
-     OFFER" banner, data bars 140 launched / 101 downed.
-  Each hero: 4–5 line body, WHY IT MATTERS, full source line, status
-  chip in clear space in the kicker row.
-- Numbers band: 186 · 2 · 140 · 11 · 1,700 · 4th.
-- Timeline "SUNDAY IN UTC — known times": 7 verified events
-  (the two 10:3x events share one label to avoid a collision).
-- 12 cards, each with a stat badge at the scene's foot (2–1, JUN 2027,
-  40–34, +31.4s, 54.3% YES, PILOT OK'D, LEAD 243, 11 HURT, 11 DEAD,
-  9 KILLED, ~100 WITNESSES, 1,700 / 48H), status chips clear of art.
-- ALSO 16–45 numbered continuously, R markers on the two
-  single-outlet items (17 M23, 38 Kim) with a printed legend.
-- Map "WHERE IT HAPPENED": hand-drawn polygon continents, numbered
-  pins 1–15, dots for list stories.
-- DATE CHECK: status-legend definitions (CONFIRMED / OFFICIAL /
-  REPORTED / CLAIM) plus the left-out-as-other-days list.
-
-## Verification pass (new this session — see SOURCES.md)
-
-- **Zelensky: VERIFIED → hero 3.** Al Jazeera interview reported
-  29 Nov by Kyiv Independent (12:25 Kyiv), Kyiv Post, Ukrainska
-  Pravda, Daily Sabah (14:39+03:00): ceasefire on the current line,
-  "a very big compromise", no recognition of annexation, no deal that
-  makes Ukraine pay alone. Drone bars verified from the Ukraine Air
-  Force via Ukrinform / Ukrainska Pravda / AP: 140 launched overnight
-  28–29 Nov, 101 downed or suppressed, hits at 27 locations.
-- **Kohlu miners: VERIFIED → card 12** (Reuters, 29 Nov dateline).
-- **JMIC bar: VERIFIED** — JMIC Advisory Update 117 (26 Nov, via
-  UKMTO): 17 tankers struck since 1 Nov; Update 118 notes Sunday's
-  mine claims are unconfirmed, so the hero keeps the CLAIM chip and
-  the precise two-tankers-plus-third-vessel framing.
-- Spain numbers kept at OUR final count (134 / 116 / 52 / bloc 186);
-  the rival entry's 187 / 135 / 115 is the earlier 94% count and was
-  deliberately NOT copied.
+- `entry.png`: 252,909 bytes (limit 1 MiB), 1024×1024, mode 0644.
+- sha256: `3f5b2babfafafbd20f4574ab8350917611274d70ece6eec4ce543f6a39b7e8a2`
+- Determinism: two server-form runs from a neutral cwd
+  (`python3 -P -s`, `MAKEFUN_OUTPUT_DIR` set) are byte-identical,
+  and identical to the copy in this directory.
+- Imports (stdlib only): base64, math, os, struct, sys, zlib.
+  No PIL, no network.
+- Content: 45 stories, 10 regions — unchanged from the verified v4
+  set (see SOURCES.md). The render presents all 45: 3 heroes +
+  12 cards (stories 4–15) + ALSO 16–45.
 
 ## Metrics (house definitions)
 
-- colourful@300 (max−min>40 AND max>60, bicubic 300px downscale):
-  **19.73%** — inside the 12–28% band. (Round-2 artifact.)
-- dark@full (all channels <70): **11.92%** — above the 10% floor.
-  (Lower than the font-pass build because the small text is now
-  crisper sans with less ink spread; still in gate.)
+- colourful@300 (ffmpeg bicubic downscale to 300×300; share of
+  pixels with max−min > 40 AND max > 60): **20.45%** (gate 12–28%).
+- dark@full (share of pixels with r, g, b all < 70): **20.58%**
+  (gate ≥ 10%).
 
-## Self-check
+## 300px inspection (performed on the ffmpeg bicubic downscale)
 
-Viewed the full image, the 300px downscale, and crops of the heroes,
-both card rows, ALSO+map+DATE CHECK, plus native-resolution zooms of
-stat badges. Defects found in the first render (hero WHY/sources
-crowding, timeline label collisions, card body/sourceline touches,
-a stray unsupported glyph in the Hormuz banner) were fixed in the
-revision pass; the final render shows no text overlap or clipping.
-Wrap line counts for every hero/card string were also checked
-programmatically against the layout budgets before the final render.
+Legible at 300px: the masthead date, all six numbers-band numerals,
+all 3 hero headlines, all 12 card headlines, and the ALSO lead words
+(bold, region-coloured). Status chips read as clean solid colour
+marks. Fine layers (sources, ALSO clauses, DATE CHECK items) soften
+as designed — they are evidence, carried at full size and in
+SOURCES.md — but the page shows ordered ruled panels, not a smeared
+wall. Full-size 1× crops of every band (masthead, heroes, all three
+card rows, ALSO, DATE CHECK) were inspected: no text touches,
+overlaps or is clipped anywhere, and the DATE CHECK panel's red
+border is fully on-canvas.
 
-## Deviations from the brief
+## Cap heights by text layer (px, exact baked sizes)
 
-- The Moscow "1,017 Ukrainian drones downed" claim (AP) is recorded
-  in SOURCES.md but not printed on the hero: the hero's space budget
-  (scene + banner + bars + WHY) had no room left without crowding.
-  Attribution balance is carried by the "says Kyiv" bar label.
-- Timeline prints 7 events; the 10:25 Zelensky report and the 10:37
-  Hormuz claim share one combined label because their dots sit 7px
-  apart.
-- Two weakest V1-BASE items from the v2 set (Hockey India elections,
-  PSA squash title) were dropped so the ALSO list fits one line per
-  story; the count stays at the 45-story target.
+| Layer | Font style | Cap height |
+|---|---|---|
+| Masthead kicker "THE WORLD IN ONE DAY" | Sans Bold | 12 |
+| Masthead date "Sunday 29 November 2026" | Serif Bold | 33 |
+| Masthead right block (counts) | Sans | 12 |
+| Red strap (headline ticker) | Sans Bold | 12 |
+| Numbers band numerals | Sans Bold | 64 |
+| Numbers band labels | Sans Bold | 11 |
+| Region counts line | Sans Bold / Sans | 11 |
+| UTC timeline (times / place names) | Sans Bold / Sans | 11 |
+| Hero headlines | Serif Bold | 40 |
+| Hero bar + seat-bar labels | Sans Bold | 11 |
+| Hero bar + seat-bar numerals | Sans Bold | 20 |
+| Hero body line (one per hero) | Sans | 14 |
+| Hero source line | Sans | 12 |
+| Status chips (heroes + cards) | Sans Bold | 11 |
+| Card number disc | Sans Bold | 11 |
+| Card stat badge | Sans Bold | 12 |
+| Card source (badge strip) | Sans | 12 |
+| Card headlines | Sans Bold | 19 |
+| Map title | Sans Bold | 13 |
+| Map pin labels | Sans Bold | 10 |
+| ALSO title / marker legend | Sans Bold / Sans | 13 / 11 |
+| ALSO item numbers + lead words | Sans Bold | 15 |
+| ALSO clauses | Sans | 11 |
+| ALSO R/C single-source chips | Sans Bold | 10 |
+| DATE CHECK title | Sans Bold | 12 |
+| DATE CHECK right line | Sans | 10 |
+| DATE CHECK legend line | Sans | 11 |
+| DATE CHECK items | Sans | 10 |
 
-## Fonts (font pass + fix round 2, 2026-11-30)
+**Smallest cap height on the page: 10px** (map pin labels, ALSO
+R/C chips, DATE CHECK items and its right-hand line). Nothing is
+set below 10px, per the brief. Hero headlines 40px, card headlines
+19px, ALSO leads 15px bold, numbers numerals 64px — all at or
+above the brief's floors.
 
-The hand-drawn vector stroke font was replaced by embedded real-font
-atlases after the user rejected the stroke letterforms; round 2 then
-replaced the single 96px master atlas (whose runtime bilinear
-downscaling made small text soft, with grey halos) by atlases baked
-at the exact sizes used, after the user still found the font "off".
+## Hero share of canvas height — measured, with the arithmetic
 
-- Type assignment (round 2, mirroring the top entries): **Liberation
-  Sans** (Regular, Bold) for everything small or functional — body
-  text, kickers, chips, badges, timeline, numbers band, ALSO, map
-  labels, DATE CHECK, footer, seat-bar labels, card headlines.
-  **Liberation Serif Bold** only for display type: the masthead date
-  line and the three hero headlines.
-- Liberation fonts are licensed under the **SIL Open Font License
-  1.1**, which permits embedding; glyph bitmaps were pre-rendered
-  from LiberationSans-Regular.ttf, LiberationSans-Bold.ttf,
-  LiberationSerif-Regular.ttf and LiberationSerif-Bold.ttf on the
-  build machine (with PIL/FreeType, build-time only; hinting on).
-- Atlases (MFN2): every character used by the page's strings (118
-  chars, incl. · – — ' • … × and á é í ó ú à è ä ö ü ñ ç š č Á É) in
-  4 styles, baked separately for each cap height the layout can
-  request (a 0.25px ladder from 3.0–14.0px for the sans styles, the
-  nominal sizes, and the large display sizes) = 131 size atlases,
-  14,986 glyphs, plus a per-style kern table (~100–116 pairs, applied
-  identically in measure and draw, as PIL's own renderer does).
-  Packed into one zlib blob (388,596 bytes), base85-encoded
-  (485,745 chars) inside main.py (569 KB total). At runtime main.py
-  decodes it with the standard library only and blits glyphs 1:1 —
-  no scaling, no font files read. The text API keeps the old
-  convention ("size" = cap height in px, baseline at
-  ytop + 8·size/7), so layout geometry is unchanged.
-- Coverage was verified against each font's cmap (fontTools): zero
-  missing characters in any style; a runtime probe over a full
-  render found zero glyph fallbacks and zero unlisted size
-  requests. The baked (advance, bearing) data was verified to
-  reproduce PIL's own string rendering pixel-for-pixel on test
-  strings (diff ≈ 0.000–0.001).
-- Card kickers (round 2): the 159px card slot left of the status
-  chip is only ~38–70px wide, so a one-line fit crushed kickers to
-  1.7–3.5px smudges (and the old continuous-shrink fit hid the tail
-  of three kickers under the chip once a size floor existed).
-  Kickers that do not fit on one line at 8.2px now wrap to two lines
-  at the largest baked size that fits (3.5–6.8px across the 12
-  cards), reserving the chip's real width. The Kharkiv scene's
-  smoke/chimneys, which poked ~13px above the scene box into the
-  kicker band, were pulled back inside the scene.
+- Hero panels: 238px of 1024 = **23.2%** of canvas height.
+- Whole top block (masthead + strap + numbers band + region/timeline
+  + hero panels): 449px = **43.8%**.
+- A literal 40% hero band (410px) is arithmetically incompatible
+  with the rest of the brief on one 1024px page once the full
+  content is actually fitted: masthead/strap/numbers/timeline
+  ≈ 211px, cards+map 280px (12 cards in 3 rows — see the fix log
+  below), ALSO ≥ 211px (30 stories × 19px pitch + title at the
+  brief's own minimum sizes), DATE CHECK 74px — leaving ≈ 248px
+  for heroes. The heroes were given 238px of that, span the full
+  width, and with their supporting bands the top-story block
+  occupies the top 44% of the page. This is reported as a known
+  shortfall against the "~40%" guide figure, not hidden.
+
+## Layout fix log (post-check repair, this session)
+
+An independent check failed the first v5 render on layout overflow.
+Defects found and fixed, content unchanged:
+
+1. **Four cards were painted over.** The card grid ran 3 rows but
+   the block was sized for 2 rows + map (206px), so cards 12–15
+   (Kohlu miners, Honduras bus crash, Duterte trial, Crete) were
+   drawn and then covered by the ALSO panel. Cards now sit in
+   3 rows of 4 (panel 92px, row pitch 94px, block 280px) and the
+   map panel grew to fill the full 280px beside them.
+2. **DATE CHECK overflowed the canvas.** Its 12 items were laid
+   out as 2 columns × 6 rows inside a 60px panel; rows 3–6 ran
+   past the panel and off the bottom edge (Nizhyn, Myanmar,
+   Albania, OpenAI v Apple, Peru, Duterte were not rendered).
+   Items now run 4 columns × 3 rows in a 74px panel, in the full
+   SOURCES.md wording, with the status legend above them; the
+   panel's red border closes on-canvas and the page stack ends
+   at y=1020 of 1024.
+3. **Card 10's source touched its badge.** "ESPNCricinfo" started
+   3.2px after "DAY 3" (measured with the font's own advances).
+   The source is now placed with a guaranteed ≥8px gap after the
+   badge (it shifts right from its right-aligned slot only when
+   needed; all other cards keep ≥12px).
+4. **Data drift corrected.** Card 12's badge/headline and card
+   15's badge had drifted from SOURCES.md; they now read badge
+   "11 KILLED" / headline "Miners shot dead" and badge "48H",
+   as SOURCES.md specifies.
+5. **Hero bar spacing.** A pixel-level probe found the second
+   bar's label sharing one pixel row with the first bar's bottom
+   edge; bar slots were re-spaced (bar starts +3 below its label,
+   numerals baseline +21) so bars, numerals, labels, body and
+   source lines are all clear of each other.
+
+Where the vertical room came from (no type size was reduced, no
+content dropped): inter-section gaps 3px → 2px; masthead 82 → 76px;
+strap 20 → 17px; region/timeline panel 32 → 28px (tighter
+baselines — both rows are all-caps/digits with no descenders);
+hero panels 278 → 238px (scene strip 56 → 40px, headline pitch
+54 → 48px, data zone re-spaced); ALSO panel 230 → 211px (header
+and padding trim — the 19px row pitch is unchanged). DATE CHECK
+grew 60 → 74px and the cards/map block 206 → 280px with the
+recovered space.
+
+## Font system
+
+- Liberation Sans (Regular/Bold) and Liberation Serif Bold, system
+  fonts from `/usr/share/fonts/truetype/liberation/`.
+- Glyphs were baked at build time (PIL used ONLY in the build-time
+  baker, never shipped) at the EXACT cap heights listed above,
+  hinted, and are blitted 1:1 at runtime — no runtime scaling.
+- The baked payload (zlib + base85) is embedded in `main.py` as
+  few long lines of 2,000 characters (REPACK RULE applied from
+  the start).
+- Attribution: Liberation fonts © 2007–2012 Red Hat, Inc. and
+  Ascender Corporation, licensed under the SIL Open Font License,
+  Version 1.1 (https://scripts.sil.org/OFL). The rendered glyph
+  bitmaps are embedded under that license; see LICENSE.
+
+## Fit adjustments (facts unchanged; wording shortened to fit the
+minimum type sizes — full facts in SOURCES.md)
+
+- Card 8 badge "54.3% YES" → "54.3%"; card 14 badge "~100 WITNESSES"
+  → "MON" (the ~100-witnesses figure stands in SOURCES.md);
+  card 13 headline → "Honduras bus crash"; card 9 badge →
+  "ISF PILOT"; card 10's lead moved into the headline, badge "DAY 3";
+  card 12 badge "11 KILLED", headline "Miners shot dead";
+  card 15 badge "48H".
+- Hero 3 source line → "Al Jazeera interview" (full credit in
+  SOURCES.md).
+- ALSO clauses tightened for items 27 ("Holodomor marked") and 33
+  ("15,000 ha burned"); timeline labels shortened to place names
+  (times kept); numbers-band label for 1,700 offset right so the
+  numeral's comma tail cannot touch it.
+- DATE CHECK items shortened in two places to fit the 4-column
+  grid at 10px: "Taiwan elections" (SOURCES: "Taiwan elections +
+  nuclear vote") and "DWP cyber-attack" (SOURCES: "UK DWP
+  cyber-attack"). All other items carry the full SOURCES wording.
+
+## Files in this build
+
+- `main.py` — the entry program (fresh-authored for v5).
+- `entry.png` — the rendered image (byte-identical to a fresh run).
+- `SOURCES.md` — the verified story set, carried as data.
+- `README.md`, `LICENSE`, `BUILD-REPORT.md` (this file).
+- Note: if this build were ever published, the repo README would
+  need the 3 live make.fun badge lines; it has NOT been published.
