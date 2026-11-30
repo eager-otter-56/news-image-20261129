@@ -1,213 +1,199 @@
-# SOURCES — news-image-20261129 (full-day final v2)
+# SOURCES — news-image-20261129 v4 (top-mimic rebuild)
 
-Every story in the entry was re-verified against a primary wire in the
-builder session of 2026-11-30, unless marked **V1-BASE**. All times UTC.
+Base data: the verified 45-story set from the v2 build session
+(~/workspace/makefun/news29/work-final/SOURCES.md), carried as DATA.
+New in v4: a fresh verification pass (this session, 2026-11-30) for the
+Zelensky hero, the Kohlu miners card and the JMIC cumulative bar.
 Date rule: only events that happened or were first reported on Sunday
-29 November 2026 (any time zone). Daily Telegraph NZ was never used as a
-date source.
+29 November 2026 (any time zone). All times UTC unless stated.
+
+## NEW VERIFICATION PASS (this session)
+
+### Zelensky ceasefire offer — VERIFIED → HERO 3
+- Kyiv Independent, 29 Nov 2026, 12:25 Kyiv time: Ukraine is ready for
+  a ceasefire with Russia along the current front line to pave the way
+  for diplomatic negotiations, President Zelensky said in an interview
+  with Al Jazeera on Nov. 29. A ceasefire along the current front line
+  would be a "very big compromise"; Kyiv is ready for diplomacy.
+- Kyiv Post (same day): "We are ready for such steps – to stay and stop
+  where we stand. We say ceasefire on the contact line. Is it a
+  compromise? Of course. A very big compromise."
+- UATV / Freedom (same day): Zelenskyy will not legally recognise the
+  occupied territories as Russian — "We are not ready to give Putin
+  such a gift" — and will not accept a deal that makes Ukraine alone
+  pay for the war.
+- Daily Sabah, published 2026-11-29T14:39+03:00, and Ukrainska Pravda
+  carry the same interview the same day. Al Jazeera English posted the
+  interview on 29 Nov 2026.
+- Status on the image: REPORTED (an interview statement reported by
+  several outlets the same day).
+
+### Overnight drone numbers — VERIFIED (hero 3 data bars)
+- Ukraine Air Force via Ukrinform and Ukrainska Pravda, 29 Nov:
+  Russia attacked on the night of 28–29 Nov with 140 attack drones
+  (93 jet-powered Shaheds, Gerbera, Parodiya decoys); as of 07:30 Kyiv
+  time on Sun 29 Nov, air defences had shot down or suppressed 101;
+  hits recorded at 27 locations.
+- AP wire (via Korea Herald, Sunday): "Russia launched 140 drones at
+  Ukraine overnight, Ukraine's air force said... 101 were shot down or
+  suppressed." AP also: Russia's Defence Ministry said Sunday its air
+  defences intercepted 1,017 Ukrainian drones overnight across 19
+  regions and Crimea — a Russian claim, labelled CLAIM where used.
+
+### Kohlu coal miners — VERIFIED → CARD 12
+- Reuters, 29 Nov 2026 ("Gunmen kill 11 coal miners in Pakistan's
+  Balochistan"): gunmen ambushed two mini-trucks carrying Chamalang
+  coal miners in Kohlu district, Balochistan, on Sunday, killing 11;
+  the two drivers were freed; Kohlu police chief Tayyab Iqbal quoted.
+  Dawn carried the same report. Status: REPORTED (police account).
+
+### JMIC cumulative tanker count — VERIFIED (hero 2 data bar)
+- JMIC Advisory Update 117 (26 Nov, via UKMTO): "Seventeen tankers
+  have been struck in the Strait of Hormuz since 1 Nov." Threat level
+  SEVERE. Repeated by Khaleej Times (26 Nov advisory) and Splash 247.
+- JMIC Update 118 (29 Nov) keeps the count at 17 since 1 Nov and notes
+  Iranian mine-strike claims have NOT been confirmed and no attacks
+  were confirmed in its preceding 72-hour window — so Sunday's IRGC
+  mine claim stays labelled CLAIM, and the JMIC bar is a cumulative
+  count to 26 Nov, not a confirmation of Sunday's claim.
 
 ## Heroes
 
-1. **Spain swings right** — Reuters (EFE via Reuters), Sun 29 Nov.
-   PP 134 seats (132 + UPN 2), PSOE 116, Vox 52 (up 19 on 2023's 33);
-   PP+Vox+UPN bloc 186, over the 176 majority. Sánchez conceded and
-   called Feijóo to congratulate him. Vox enters national government
-   for the first time since Franco.
-2. **OPEC+ defers 2027 quotas** — Reuters, Sun 29 Nov. 42nd ministerial
-   meeting ended with no new 2027 quotas; decision deferred to 6 June
-   2027; capacity talks to end March 2027; existing targets held for
-   Q1 2027 per delegates. Iraq challenged the DeGolyer & MacNaughton
-   capacity review; seven core members warned on shipping and
-   infrastructure attacks.
-3. **Italy win fourth Davis Cup** — Reuters / ATP, Bologna, Sun 29 Nov.
-   Italy beat Spain 2-1, fourth straight title (first since USA
-   1968–72). Musetti d. Jodar 6-7(4) 6-2 6-1; Alcaraz d. Cobolli 6-2
-   7-6(4); Musetti/Vavassori d. Alcaraz/Granollers 6-2 7-5 in the
-   doubles. 17 straight Davis Cup ties won by Italy.
+1. **Spain's right wins a majority; Sánchez concedes** — Reuters (EFE
+   via Reuters), Sun 29 Nov. PP 134 seats (132 + UPN 2), PSOE 116,
+   Vox 52 (up 19 on 2023's 33); PP+Vox+UPN bloc 186 of 350, over the
+   176 majority. Sánchez conceded and called Feijóo to congratulate
+   him. Vox enters national government for the first time since
+   Franco. Seat bar: PP+UPN 134 | Vox 52 | Others 48 | PSOE 116
+   (134+52+48+116 = 350). NOTE: the 187 / 135 / 115 figures in one
+   rival entry are the earlier 94% count — NOT used; ours is the
+   final count.
+2. **Iran's Guards say two tankers hit mines in Hormuz** — IRGC via
+   ISNA 10:37 UTC; Al Jazeera liveblog, Sun 29 Nov. IRGC Navy: two
+   tankers hit mines early Sunday (one supertanker, 2M+ barrels crude,
+   north of Khasab); a third vessel exploded off Ghanam Island in the
+   afternoon. Ships not named; no independent confirmation. Iran warns
+   Hormuz stays closed until its conditions are met. Status: CLAIM.
+3. **Zelensky offers a ceasefire on the current line** — Al Jazeera
+   interview, reported 29 Nov (Kyiv Independent 12:25 Kyiv; Kyiv
+   Post; Ukrainska Pravda; Daily Sabah 14:39+03:00). See verification
+   pass above. Bars: 140 Russian drones launched overnight / 101
+   downed or jammed, says Kyiv (Ukraine Air Force). Status: REPORTED.
 
 ## Cards (4–15)
 
-4. **France snatch it at the death** — Reuters 18:55 UTC, Twickenham.
-   France 40-34 South Africa, inaugural Nations Championship final.
-   Attissogbe last-play try (80+5) with France down to 13 men.
-   South Africa cried foul over a late scrum call (assistant coach
-   Felix Jones). Ramos 8/8 kicks.
-5. **Antonelli wins in Qatar** — Reuters, Lusail, Sun 29 Nov. Antonelli
-   (Mercedes) won, 10th win of the season; Russell 2nd (+31.476 s,
-   debris damage); Piastri 3rd; Verstappen 4th — confirming Verstappen
-   as championship runner-up. Ferrari sealed 2nd in constructors
-   (Hamilton 6th, Leclerc 7th).
-6. **Swiss back arms-export easing** — Swissinfo / Federal Statistical
-   Office, Sun 29 Nov. Arms-export easing YES 54.3% (1,439,715 v
-   1,212,223, turnout 48%); loud-fireworks ban YES 59.8%; VAT hike
-   for the 13th pension NO 55.2%; marriage-tax initiative NO 58.9%.
-   Direct exports to Ukraine stay banned.
-7. **Arsenal hold City 2-2** — Reuters, Emirates, Sun 29 Nov. Haaland
-   34', Havertz 40', Fernández 48', Timber 83'. City denied a late
-   penalty (Gyökeres handball, VAR: natural position). Arsenal stay
-   six points clear, 29 pts, 12 games.
-8. **NZ on top in Christchurch** — ESPNcricinfo, day 3, Sun 29 Nov.
-   India 246 all out (Jurel 88, Jamieson 4-69); NZ 133/3 at stumps,
-   lead 243 (Conway 51, Ravindra 46*). Akash Deep concussion, Prasidh
-   Krishna substitute.
-9. **Gaza force pilot approved** — Reuters, Sun 29 Nov. Israeli cabinet
-   approved entry of an initial pilot of the International
-   Stabilization Force into Gaza to disarm Hamas. No start date yet.
-   Kushner called it "a positive step".
-10. **Three tankers hit mines** — IRGC via ISNA 10:37 UTC; Al Jazeera
-    liveblog, Sun 29 Nov. IRGC Navy: two tankers hit mines early Sunday
-    (one supertanker, 2M+ barrels crude, north of Khasab), a third
-    exploded off Ghanam Island in the afternoon. Iran warns Hormuz
-    stays closed until its conditions are met. Saudi-led coalition
-    struck Houthi-held Ras Isa port; Houthi claims on Jeddah port are
-    labelled CLAIM.
-11. **Kharkiv factory hit** — Reuters, Sun 29 Nov. Russia says it struck
-    a Philip Morris tobacco factory in Kharkiv, claiming it made
-    ammunition — CLAIM. Missile attack injured 11 incl. 2 children;
-    2 killed in Vinnytsia.
-12. **Bus plunges into ravine** — Reuters. Crash Sat 28 Nov local
-    (Comayagua), first reported Sun 00:10 UTC. At least 9 killed,
-    28 injured; bus hit a pickup and fell into a ravine. Driver Eddie
-    Sáenz among the dead.
-13. **Duterte trial opens Monday** — Manila Times; ICC Q&A; Nikkei
-    23:11 UTC, Sun 29 Nov. Trial opens Mon 30 Nov before Trial Chamber
-    III; prosecutors expect ~100 witnesses; first five witnesses
-    Nov 30–Dec 18; hearings through April 2027.
-14. **German outsider takes PGA** — AP / Golf Australia, The Lakes,
-    Sydney, Sun 29 Nov. Nicolai von Dellingshausen won the Australian
-    PGA at 16 under, by two shots (final round 72); first German
-    winner; Haydn Barron, Kiradech Aphibarnrat, Nicolai Højgaard tied
-    2nd at 14 under; earns first US PGA Championship start.
-15. **Pakistan troops to Saudi** — Anadolu 08:44 UTC, Sun 29 Nov.
-    Deployment announced Sunday (send-off ceremony Sat 28 Nov) under
-    the Mecca Joint Defence Agreement, amid escalating Houthi attacks
-    on Saudi Arabia.
-
-## Also on Sunday (16–38)
-
-16. Crete migrants — Reuters; Al Jazeera 19:25 UTC, Sun 29 Nov.
+4. **Italy win a fourth straight Davis Cup** — Reuters / ATP, Bologna.
+   Italy beat Spain 2–1; fourth straight title, first such run since
+   USA 1968–72. Musetti/Vavassori won the deciding doubles 6–2 7–5.
+   Badge: 2–1.
+5. **OPEC+ puts off 2027 quotas** — Reuters. 42nd ministerial meeting:
+   no new 2027 quotas; decision moved to 6 June 2027; capacity talks
+   to March 2027; existing targets held for Q1 2027. Badge: JUN 2027.
+6. **France snatch it at the death** — Reuters 18:55 UTC, Twickenham.
+   France 40–34 South Africa, Nations Championship final; Attissogbe
+   try at 80+5 with France down to 13 men. Badge: 40–34.
+7. **Antonelli wins in Qatar** — Reuters, Lusail. 10th win of 2026;
+   Russell 2nd (+31.4s, debris damage), Piastri 3rd, Verstappen 4th.
+   Badge: +31.4s.
+8. **Swiss back arms-export easing** — Swissinfo / Federal Statistical
+   Office. Arms YES 54.3%; fireworks ban YES 59.8%; VAT rise NO
+   55.2%. Badge: 54.3% YES.
+9. **Gaza force pilot approved** — Reuters. Israeli cabinet approved
+   entry of an initial pilot of the International Stabilization Force
+   into Gaza to disarm Hamas; no start date. Badge: PILOT OK'D.
+10. **NZ on top in Christchurch** — ESPNcricinfo, day 3. India 246 all
+    out (Jurel 88); NZ 133/3, lead by 243 at stumps. Badge: LEAD 243.
+11. **Kharkiv factory hit** — Reuters. Russia says it struck a Philip
+    Morris factory, claiming it made ammo — CLAIM; missiles injured
+    11 incl. 2 children. Badge: 11 HURT.
+12. **Gunmen kill 11 coal miners** — Reuters, Kohlu, Balochistan (see
+    verification pass). Two trucks ambushed; drivers freed. Badge:
+    11 DEAD.
+13. **Bus plunges into ravine** — Reuters. Crash Sat 28 Nov local
+    (Comayagua, Honduras), first reported Sun 00:10 UTC; at least 9
+    killed, 28 hurt. Badge: 9 KILLED.
+14. **Duterte trial opens Monday** — Manila Times; ICC; Nikkei 23:11
+    UTC. Trial opens Mon 30 Nov; ~100 witnesses expected. Badge:
+    ~100 WITNESSES.
+15. **1,700 reach Crete in 48h** — Reuters; Al Jazeera 19:25 UTC.
     ~1,700 rescued or arrived in 48 hours; 190 rescued Sunday
-    (Frontex drones); 2 bodies recovered on Gavdos; ~2,500 migrants
-    on Crete; Greece called it the "most difficult" 48 hours of the
-    year.
-17. Kim China visit — Kyodo, reported 09:52 UTC, Sun 29 Nov. Kim may
-    visit China early December for a Xi summit, several cities;
-    screens erected overnight 28 Nov along the Dandong railway.
-    Neither Beijing nor Pyongyang has announced it — labelled
-    REPORTED/CLAIM. South Korean President Lee said 29 Nov it is hard
-    to predict.
-18. M23 violence — Al Jazeera Inside Story 19:34 UTC, Sun 29 Nov.
-    Rebranded M23 unleashed a new wave of violence; nearly 500,000
-    displaced; army fighting a Kabila-led coalition; Ebola outbreak
-    ongoing.
-19. Guatemala colonel — Al Jazeera 19:34 UTC, Sun 29 Nov (announced
-    Sat by AJR/ODHAG). Retired colonel Otto Guillermo Eduardo Noack
-    Sierra, 73, arrested; accused of killings/disappearances of at
-    least 400 Ixil Maya in 1982.
-20. Ebola deaths pass 6,000 — DR Congo government data, Sun 29 Nov.
-21. Swiss cantonal votes — Swissinfo, Sun 29 Nov. Valais narrowly
-    rejected a CHF 22/hr minimum wage; Lucerne lowered the
-    petition-signing age from 18 to 14.
-22. Scotland lose 34-26 to Argentina — Reuters, Sun 29 Nov, 7th-place
-    playoff, Nations Championship.
-23. 30 Filipinos lured to Russia — Manila Times, Sun 29 Nov.
-24. Victoria flood warnings — Bureau of Meteorology, Sun 29 Nov.
-    Moderate flood warnings for the Loddon, Avoca (Vic) and Meander
-    (Tas); final flood watch issued 12:49 AEDT.
-25. Kenya State House Sh8.4bn — **V1-BASE** (see note below).
-26. Gaza Sunday deaths — Anadolu; Al Jazeera liveblog, Sun 29 Nov.
-    2 killed Sunday (a 16-year-old boy and a young man, drone strikes
-    on a tent area and a university shelter); Gaza health ministry
-    total since the ceasefire 1,720. (The brief's "5 killed incl. 3 in
-    a Rafah drone strike" was Friday 28 Nov — corrected.)
-27. Netanyahu–Eisenkot unity talks end without a deal — AP; Haaretz
-    14:26 IST, Sun 29 Nov. ~2 hours in Tel Aviv; no further meetings
-    planned; Eisenkot tasked with forming a government by 6 Dec.
-28. Holodomor memorial, Jerusalem — Embassy of Ukraine, Sun 29 Nov
-    15:00. Ceremony at the Wohl Rose Garden monument; flowers and
-    wheat ears laid.
-29. Mosgiel bike crash — RNZ / NZ Police, Sun ~10:50am. Motorcyclist
-    critically injured, Henley Rd south of Mosgiel, car vs motorbike.
-30. Arthur's Pass crash — RNZ / 1News / NZ Police, Sun ~10:50am.
-    Motorcyclist moderately injured, Deaths Corner, Otira Highway,
-    car vs motorbike.
-31. Sunday Telegraph "PUBLIC ENEMY" — Daily Telegraph (Sydney) front
-    page, Sun 29 Nov. Extremist in a police beheading threat "for
-    ISIS" gets a taxpayer home subsidy.
-32. SSS/GSIS pensions — Manila Times, Sun 29 Nov. SSS to release
-    P45.26bn in 13th-month + December pensions to 4.1M+ pensioners
-    from Dec 1 (P25.33bn Dec 1, P19.88bn Dec 4); GSIS Christmas cash
-    gift raised from P10,000 to P15,000.
-33. ASEAN South China Sea warning — Manila Times, Sun 29 Nov. ASEAN
-    raised concern over land reclamation, dangerous activities and
-    serious incidents in the South China Sea; Code of Conduct talks
-    with China monthly since Nov 2025.
-34. Flinders Island wildfire — 7NEWS / ABC Hobart / Tasmania Fire
-    Service, Sun 29 Nov. 15,000+ ha burned; ~9 structures
-    damaged/destroyed incl. 2 homes; Premier Jeremy Rockliff visited
-    Sunday; ~75% of the perimeter controlled.
-35. Kamchatka quake — Russian Geophysical Service / USGS. M6.2 (RGS)
-    at 01:15 local Sun 29 Nov = 13:15 UTC Sat 28 Nov; depth 189 km;
-    USGS put it at 6.7; no tsunami; intensity 3 in
-    Petropavlovsk-Kamchatsky. Included as a 29 Nov local-time event,
-    with the magnitude discrepancy noted.
-36. Spain house convenes 23 Dec — Reuters, Sun 29 Nov.
-37. Trump welcomes Spain result; Meloni congratulates Feijóo and
-    Abascal — Reuters, Sun 29 Nov.
-38. Kushner calls Gaza force pilot "a positive step" — Reuters,
-    Sun 29 Nov.
+    (Frontex drones); ~2,500 migrants now on Crete. Badge: 1,700 / 48H.
 
-## Items 39–45 — V1-BASE transparency note
+## Also on Sunday (16–45)
 
-Items 39–45 (JPost identifies surgeon in TASS report; Kenya–DRC thaw;
-Seoul watches Kim trip; India cracks down after tainted-water deaths;
-Ayodhya–Janakpur train bookings open to pilgrims; Hockey India
-elections cleared; Ayaan Vaziralli wins first PSA squash title) are
-carried from the v1 verified base supplied in the coordinator brief.
-They were verified in the v1 build session and were **not**
-individually re-searched in this session. They are included on that
-basis and are labelled as such here.
+16. Arsenal hold City 2–2 — Reuters, Emirates. Haaland 34', Havertz
+    40', Fernández 48', Timber 83'; Arsenal stay six points clear.
+17. M23 wave displaces 500,000 — Al Jazeera 19:34 UTC. [R]
+18. Guatemala colonel held over 1982 — Al Jazeera. Retired colonel
+    Noack Sierra, 73, accused over at least 400 Ixil Maya deaths.
+19. Ebola deaths pass 6,000 in DR Congo — DR Congo govt data.
+20. Swiss cantons: Valais says no to CHF 22 wage floor — Swissinfo.
+21. Scotland lose 34–26 to Argentina — Reuters, 7th-place playoff.
+22. 30 Filipinos lured to Russia — Manila Times.
+23. Victoria floods: Loddon, Avoca warned — Bureau of Meteorology.
+24. Kenya State House spend Sh8.4bn — V1-BASE (carried from the v1
+    verified base; not individually re-searched since).
+25. Gaza: 2 killed Sunday, toll 1,720 — Anadolu; Al Jazeera liveblog.
+26. Netanyahu–Eisenkot talks end, no deal — AP; Haaretz 14:26 IST.
+27. Holodomor remembered in Jerusalem — Embassy of Ukraine, 15:00.
+28. Mosgiel bike crash: rider critical — RNZ / NZ Police.
+29. Arthur's Pass rider hurt in crash — RNZ / 1News / NZ Police.
+30. Sydney "PUBLIC ENEMY" front page — Sunday Telegraph (Sydney).
+31. SSS to pay P45.26bn pensions — Manila Times.
+32. ASEAN warns on South China Sea — Manila Times.
+33. Flinders Island fire: 15,000 ha burned — ABC / Tasmania Fire
+    Service.
+34. Kamchatka M6.2 quake — Russian Geophysical Service (01:15 local
+    Sun 29 Nov; USGS put it at 6.7; no tsunami).
+35. Spain house convenes 23 Dec — Reuters.
+36. Trump welcomes Spain result — Reuters.
+37. Kushner: Gaza pilot "positive step" — Reuters.
+38. Kim may visit China — report — Kyodo 09:52 UTC. Neither capital
+    has announced it. [R]
+39. Post names surgeon in TASS report — V1-BASE.
+40. Kenya–DRC thaw after talks — V1-BASE.
+41. Seoul watches Kim trip closely — V1-BASE.
+42. India acts on tainted-water deaths — V1-BASE.
+43. Ayodhya–Janakpur train bookings open — V1-BASE.
+44. German outsider takes PGA — AP / Golf Australia, Sydney. Von
+    Dellingshausen won at 16 under, first German winner.
+45. Pakistan troops to Saudi — Anadolu 08:44 UTC. Deployment under
+    the Mecca Joint Defence Agreement.
+
+Total: 45 stories, 10 regions (Europe 9, Middle East 9, Oceania 7,
+Africa 4, SE Asia 4, South Asia 3, East Asia 3, Ukraine/Russia 3,
+Latin America 2, N America 1).
 
 ## Numbers band
 
-134 PP seats; 116 PSOE seats; 52 Vox seats; 186 PP+Vox bloc — Reuters.
-40-34 France win — Reuters 18:55 UTC. 54.3% Swiss arms YES —
-Swissinfo / Federal Statistical Office. 243 NZ lead — ESPNcricinfo.
-1,700 Crete in 48h — Reuters / Al Jazeera 19:25 UTC.
+186 of 350 seats (PP bloc + Vox — Reuters) · 2 tankers mined, Iran
+claims (IRGC via ISNA) · 140 drones at Ukraine, 101 downed (Ukraine
+Air Force) · 11 coal miners shot dead (Reuters) · 1,700 reached Crete
+in 48h (Reuters / Al Jazeera) · 4th Davis Cup in a row for Italy
+(Reuters / ATP).
 
 ## UTC timeline
 
 - 00:10 — Honduras crash first reported (Reuters)
-- 02:35 — Kamchatka M6.2 quake reported (Russian Geophysical Service)
 - 08:44 — Pakistan troops announced (Anadolu)
-- 09:52 — Kim China visit reported (Kyodo)
+- 10:25 — Zelensky ceasefire interview reported (Kyiv Independent,
+  12:25 Kyiv time)
 - 10:37 — IRGC: two tankers hit mines (ISNA)
-- 15:00 — Jerusalem Holodomor ceremony held (Embassy of Ukraine)
+- 15:00 — Holodomor ceremony, Jerusalem (Embassy of Ukraine)
 - 18:55 — France win Nations final (Reuters)
 - 23:11 — Duterte trial preview (Nikkei)
 
 ## DATE CHECK box (deliberately excluded — other days)
 
-Taiwan local elections + nuclear vote — Sat 28 Nov. LA M5.0 quake —
-Sat 28 Nov. Kunar school blast, 10 killed — Sat 28 Nov. Nizhyn
-strike, 7 killed — Sat 28 Nov. Myanmar wedding airstrike, 21 killed
-— Sat 28 Nov. Albania Tirana clashes, 35 hurt — Sat 28 Nov. UK DWP
-cyber-attack confirmed — Sat 28 Nov. Macy's 100th parade held —
-Sat 28 Nov. S&P France outlook cut — Fri 27 Nov. OpenAI v Apple
-countersuit filed — Fri 27 Nov. Peru helicopter crash, 8 killed —
-Fri 27 Nov. Duterte trial itself opens — Mon 30 Nov.
+Taiwan elections + nuclear vote — Sat 28. LA M5.0 quake — Sat 28.
+Kunar school blast — Sat 28. Nizhyn strike, 7 killed — Sat 28.
+Myanmar wedding airstrike — Sat 28. Albania Tirana clashes — Sat 28.
+UK DWP cyber-attack — Sat 28. Macy's parade — Sat 28. S&P France
+outlook — Fri 27. OpenAI v Apple suit — Fri 27. Peru helicopter,
+8 dead — Fri 27. Duterte trial itself — Mon 30.
 
-## Dropped during verification (not in the entry)
+## Status legend (printed in the DATE CHECK box)
 
-- "Zelenskyy accepting a Ukraine ceasefire" — unverified, dropped.
-- Trump/Iran power-plant threat claims — weak source, dropped.
-- Nathan Lyon dropped from the Ashes squad — squad named Sat 28 Nov,
-  dropped as a story.
-- Ronda referendum on banning Vox — not verified, dropped.
-- The brief's "38,616,949 voters" (Spain) — not verified, not used.
-- Brent $95.44 Friday settle — not verified, not used.
-- Brief's list of ISF troop-contributing countries (Morocco, Kosovo,
-  Albania, Kazakhstan, Uganda) — not verified by this session, not used.
-- Peru helicopter crash, UN rapporteur Albanese arrival in Mexico City,
-  Macy's parade, S&P France outlook, OpenAI v Apple countersuit —
-  all verified as 27/28 Nov items; moved to the DATE CHECK box.
+CONFIRMED = several outlets or an official count · OFFICIAL = an
+authority's word · REPORTED = one outlet · CLAIM = one side's word
+only; the Hormuz tankers are unnamed and unverified.
